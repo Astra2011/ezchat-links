@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# 所有非真实文件请求交给 index.php 前端控制器。
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
